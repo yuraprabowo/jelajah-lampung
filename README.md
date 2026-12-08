@@ -16,8 +16,8 @@ Buka `index.html` di peramban. Font Google memerlukan internet.
 Semua konten ada di `js/data.js`. Tambahkan `foto:'img/nama.jpg'` pada sebuah item untuk memakai foto asli.
 
 ## Anggota kelompok
--Khoiria Ulfa  – 2025606601009
--Pipin Suryana – 2025606601019
--daffa saputra – 2025606601027
--silmi mutiara - 2025606601007
--Yura Prabowo  -2025606601041
+- Khoiria Ulfa – 2025606601009
+- Pipin Suryana – 2025606601019
+- Daffa Saputra – 2025606601027
+- Silmi Mutiara – 2025606601007
+- Yura Prabowo – 2025606601041
