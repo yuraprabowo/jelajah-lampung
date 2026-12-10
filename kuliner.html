@@ -1,25 +1,241 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kuliner | Jelajah Lampung</title>
-<meta name="description" content="Panduan kuliner dan oleh-oleh khas Lampung.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<meta name="description" content="Jelajahi makanan khas, tempat makan, dan oleh-oleh terbaik dari Lampung.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/style.css">
+
+<style>
+/* Tampilan khusus halaman kuliner */
+body[data-page="kuliner"] {
+    background: #faf8f3;
+    color: #26352d;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body[data-page="kuliner"] .kuliner-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    padding: 65px 7%;
+    margin-bottom: 45px;
+    background:
+      linear-gradient(90deg, rgba(17,39,29,.92), rgba(17,39,29,.62)),
+      url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+}
+
+body[data-page="kuliner"] .kuliner-hero-content {
+    max-width: 700px;
+}
+
+body[data-page="kuliner"] .eyebrow {
+    display: inline-block;
+    color: #f4c66a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+body[data-page="kuliner"] .kuliner-hero h1 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.1;
+    margin: 0 0 18px;
+}
+
+body[data-page="kuliner"] .kuliner-hero p {
+    max-width: 570px;
+    color: #f1eee6;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+body[data-page="kuliner"] .kuliner-intro {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 35px;
+    align-items: center;
+    margin: 0 auto 35px;
+}
+
+body[data-page="kuliner"] .kuliner-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 3vw, 36px);
+    margin: 0 0 12px;
+    color: #234532;
+}
+
+body[data-page="kuliner"] .kuliner-intro p {
+    color: #68746b;
+    line-height: 1.8;
+    margin: 0;
+}
+
+body[data-page="kuliner"] .kuliner-note {
+    background: #e9efe6;
+    border-left: 4px solid #547b50;
+    padding: 20px 22px;
+    border-radius: 8px;
+    line-height: 1.7;
+    color: #405844;
+    font-size: 14px;
+}
+
+body[data-page="kuliner"] .page-h {
+    display: none;
+}
+
+body[data-page="kuliner"] .tools {
+    background: white;
+    border: 1px solid #e8e5dc;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(35,50,35,.05);
+}
+
+body[data-page="kuliner"] .tools input,
+body[data-page="kuliner"] .tools select {
+    border-radius: 9px;
+    min-height: 44px;
+}
+
+body[data-page="kuliner"] .chips {
+    margin-top: 18px;
+}
+
+body[data-page="kuliner"] #n {
+    color: #718073;
+    font-size: 14px;
+    margin: 22px 0 5px;
+}
+
+body[data-page="kuliner"] .kuliner-section-title {
+    font-family: 'Playfair Display', serif;
+    color: #234532;
+    font-size: 27px;
+    margin: 35px 0 8px;
+}
+
+body[data-page="kuliner"] .kuliner-section-desc {
+    color: #788078;
+    margin: 0 0 18px;
+    line-height: 1.7;
+}
+
+body[data-page="kuliner"] .stories {
+    padding-bottom: 55px;
+}
+
+@media(max-width:700px) {
+    body[data-page="kuliner"] .kuliner-hero {
+        min-height: 330px;
+        padding: 45px 22px;
+    }
+
+    body[data-page="kuliner"] .kuliner-intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+</style>
 </head>
+
 <body data-page="kuliner" data-type="kuliner">
+
 <a class="skip" href="#main">Lewati ke konten</a>
+
 <header class="top" id="top"></header>
+
+<section class="kuliner-hero">
+    <div class="kuliner-hero-content">
+        <span class="eyebrow">Jelajah Rasa • Lampung</span>
+        <h1>Kenali Lampung Lewat Cita Rasanya</h1>
+        <p>
+            Dari gurihnya seruit hingga manisnya keripik pisang.
+            Temukan cerita kuliner, makanan tradisional, dan oleh-oleh
+            khas yang membuat perjalananmu semakin berkesan.
+        </p>
+    </div>
+</section>
+
 <main id="main">
-<div class="wrap"><div class="page-h"><h1>Kuliner</h1><p>Dari seruit yang pedas sampai keripik pisang untuk dibawa pulang. Baca dulu, lalu cari warungnya.</p></div>
- <div class="tools"><div class="f"><label for="q">Cari makanan</label><input id="q" type="search" placeholder="Contoh: sambal"></div><div class="f"><label for="dae">Daerah</label><select id="dae"></select></div></div>
- <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div><p id="n" aria-live="polite"></p>
- <div class="stories sec" id="out" style="padding-top:.5rem"></div></div>
+<div class="wrap">
+
+    <section class="kuliner-intro">
+        <div>
+            <span class="eyebrow" style="color:#78905f">Cita Rasa Nusantara</span>
+            <h2>Setiap Hidangan Punya Cerita</h2>
+            <p>
+                Kuliner Lampung tidak hanya menawarkan rasa, tetapi juga
+                tradisi dan kekayaan budaya. Jelajahi berbagai makanan
+                khas dari setiap daerah dan temukan pilihan yang ingin
+                kamu coba.
+            </p>
+        </div>
+
+        <div class="kuliner-note">
+            <strong>Tips menjelajah kuliner</strong><br>
+            Cobalah makanan khas setempat, tanyakan tingkat kepedasannya,
+            dan jangan lupa membawa pulang oleh-oleh khas Lampung.
+        </div>
+    </section>
+
+    <section aria-label="Pencarian dan filter kuliner">
+        <h2 class="kuliner-section-title">Temukan Kuliner Favoritmu</h2>
+        <p class="kuliner-section-desc">
+            Cari berdasarkan nama makanan, pilih daerah, atau gunakan
+            kategori untuk menemukan hidangan yang kamu inginkan.
+        </p>
+
+        <div class="tools">
+            <div class="f">
+                <label for="q">Cari makanan</label>
+                <input id="q" type="search" placeholder="Contoh: seruit, tempoyak, keripik pisang">
+            </div>
+
+            <div class="f">
+                <label for="dae">Daerah</label>
+                <select id="dae"></select>
+            </div>
+        </div>
+
+        <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+
+        <p id="n" aria-live="polite"></p>
+    </section>
+
+    <section aria-label="Daftar kuliner Lampung">
+        <h2 class="kuliner-section-title">Jelajahi Pilihan Kuliner</h2>
+        <p class="kuliner-section-desc">
+            Pilihan makanan dan oleh-oleh khas Lampung untuk melengkapi
+            perjalanan wisatamu.
+        </p>
+
+        <div class="stories sec" id="out" style="padding-top:.5rem"></div>
+    </section>
+
+</div>
 </main>
+
 <footer id="foot"></footer>
+
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+
 </body>
 </html>
