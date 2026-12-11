@@ -393,3 +393,96 @@ footer a:hover {
     transition: none;
   }
 }
+
+/* ===== DESAIN BARU JELAJAH LAMPUNG ===== */
+
+:root {
+  --bg: #FFF8EC;
+  --paper: #FFFFFF;
+  --ink: #183B35;
+  --sea: #087EAB;
+  --coral: #ED7135;
+  --sun: #F5C542;
+  --mist: #D5E9DE;
+  --muted: #536C65;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.top {
+  background: linear-gradient(110deg, #087EAB, #075B62);
+}
+
+.top a {
+  color: white;
+}
+
+.btn {
+  background: var(--coral);
+  color: white;
+  border-radius: 30px;
+  transition: .25s ease;
+}
+
+.btn:hover {
+  background: #C65325;
+  transform: translateY(-3px);
+}
+
+.chip {
+  background: var(--sun);
+  color: var(--ink);
+  border-radius: 30px;
+}
+
+.story, .panel {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(24, 59, 53, .10);
+  transition: .25s ease;
+}
+
+.story:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(24, 59, 53, .16);
+}
+
+.kat {
+  color: var(--coral);
+  font-weight: 700;
+}
+
+.band {
+  background: linear-gradient(120deg, #087EAB, #075B62);
+  color: white;
+  border-radius: 22px;
+}
+
+.facts {
+  background: var(--mist);
+  border-radius: 18px;
+}
+
+.mapbox {
+  background: linear-gradient(135deg, #D5E9DE, #B9DCE7);
+  border-radius: 20px;
+}
+
+.rute {
+  background: #FFF0D2;
+  border-radius: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--sea);
+  border-color: var(--sea);
+}
+
+footer {
+  background: linear-gradient(110deg, #183B35, #087EAB);
+  color: white;
+}
+
