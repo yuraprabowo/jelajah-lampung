@@ -486,6 +486,270 @@ body[data-page="peta"] .top nav a {
   }
 }
 
+
+/* ===== REVISI AKHIR PETA JELAJAH LAMPUNG ===== */
+
+body[data-page="peta"] {
+  background: #f5f5ef;
+  color: #304237;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+}
+
+body[data-page="peta"] .map-hero {
+  padding: 35px 0 32px !important;
+  margin-bottom: 28px !important;
+  background:
+    linear-gradient(100deg, rgba(20,55,39,.84), rgba(20,55,39,.52)),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1500&q=80') center 55%/cover !important;
+}
+
+body[data-page="peta"] .map-hero-inner {
+  max-width: 760px;
+}
+
+body[data-page="peta"] .map-eyebrow {
+  font-size: 10px !important;
+  letter-spacing: 1.5px !important;
+  color: #f1dca8 !important;
+}
+
+body[data-page="peta"] .map-hero h1 {
+  font-size: clamp(25px, 3.2vw, 38px) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.5px !important;
+  margin: 10px 0 !important;
+}
+
+body[data-page="peta"] .map-hero p {
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+  max-width: 540px;
+}
+
+body[data-page="peta"] .map-intro {
+  margin-bottom: 17px !important;
+}
+
+body[data-page="peta"] .map-intro h2,
+body[data-page="peta"] .sec h2 {
+  font-size: clamp(20px, 2.3vw, 26px) !important;
+  margin-bottom: 7px !important;
+  color: #294b37 !important;
+}
+
+body[data-page="peta"] .map-intro p {
+  font-size: 13px !important;
+  line-height: 1.7;
+  color: #68766c;
+}
+
+/* Area peta dan panel informasi */
+body[data-page="peta"] .mapgrid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(270px, .8fr) !important;
+  gap: 18px !important;
+  padding: 0 0 25px !important;
+  align-items: start;
+}
+
+body[data-page="peta"] .mapbox {
+  position: relative;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  aspect-ratio: 100 / 105 !important;
+  padding: 14px !important;
+  overflow: hidden;
+  background: #e7eee5 !important;
+  border: 1px solid #d5dfd3 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(37,65,45,.06) !important;
+}
+
+body[data-page="peta"] .mapbox svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none !important;
+}
+
+body[data-page="peta"] .mapbox svg > path:first-child {
+  fill: #d5e4d6;
+  stroke: #55765d;
+  stroke-width: 1.1;
+  stroke-linejoin: round;
+}
+
+body[data-page="peta"] .mapbox svg text {
+  fill: #42634a;
+}
+
+/* Titik lokasi */
+body[data-page="peta"] .pin {
+  width: 15px !important;
+  height: 15px !important;
+  min-width: 15px !important;
+  min-height: 15px !important;
+  padding: 0 !important;
+  border: 2px solid #fff !important;
+  border-radius: 50% !important;
+  background: #c66e43 !important;
+  box-shadow: 0 1px 5px rgba(30,55,38,.25) !important;
+  z-index: 5;
+}
+
+body[data-page="peta"] .pin:hover,
+body[data-page="peta"] .pin[aria-pressed="true"] {
+  background: #315d40 !important;
+  border-color: #f5d58a !important;
+}
+
+body[data-page="peta"] .pin span {
+  left: 140%;
+  top: 50%;
+  padding: 3px 6px;
+  border: 1px solid #dce5d9;
+  border-radius: 4px;
+  background: #fffefa;
+  color: #344e3a !important;
+  font-size: 10px !important;
+  font-weight: 600;
+  line-height: 1.4;
+  text-shadow: none !important;
+}
+
+body[data-page="peta"] .pin.l span {
+  left: auto;
+  right: 140%;
+}
+
+/* Foto destinasi: jangan disembunyikan atau diganti ilustrasi */
+body[data-page="peta"] #info .art {
+  display: block !important;
+  width: 100%;
+  aspect-ratio: 16 / 9 !important;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 12px !important;
+  background: #e7eee5;
+}
+
+body[data-page="peta"] #info .art img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+body[data-page="peta"] #info .art::after {
+  display: none;
+}
+
+/* Kartu informasi dan rencana */
+body[data-page="peta"] .panel {
+  padding: 16px !important;
+  margin-bottom: 14px !important;
+  background: #fffefa !important;
+  border: 1px solid #e1e5da !important;
+  border-radius: 10px !important;
+  box-shadow: 0 3px 12px rgba(37,65,45,.05) !important;
+}
+
+body[data-page="peta"] .panel h2 {
+  font-size: 17px !important;
+  line-height: 1.35;
+  margin: 0 0 8px !important;
+  color: #294b37 !important;
+}
+
+body[data-page="peta"] .panel p,
+body[data-page="peta"] .panel li {
+  font-size: 12.5px !important;
+  line-height: 1.65 !important;
+  color: #68766c;
+}
+
+body[data-page="peta"] #info h2 {
+  font-size: 18px !important;
+}
+
+body[data-page="peta"] #info .save {
+  display: inline-block;
+  font-size: 12px !important;
+  padding: 7px 10px !important;
+  border-radius: 5px;
+  text-decoration: none;
+  background: #315d40;
+  color: white;
+}
+
+body[data-page="peta"] #info a:not(.save) {
+  font-size: 12px;
+  color: #39718a;
+}
+
+/* Rekomendasi rute */
+body[data-page="peta"] .sec {
+  padding-top: 26px !important;
+  padding-bottom: 32px !important;
+}
+
+body[data-page="peta"] .rutes {
+  gap: 13px !important;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+}
+
+body[data-page="peta"] .rute {
+  padding: 16px !important;
+  background: #fffefa !important;
+  border: 1px solid #e1e5da !important;
+  border-radius: 10px !important;
+  box-shadow: 0 3px 12px rgba(37,65,45,.05) !important;
+}
+
+body[data-page="peta"] .rute h3 {
+  font-size: 16px !important;
+}
+
+body[data-page="peta"] .rute li {
+  font-size: 12px !important;
+  line-height: 1.6;
+}
+
+body[data-page="peta"] .rute .btn {
+  padding: 7px 10px !important;
+  font-size: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Responsif */
+@media (max-width: 800px) {
+  body[data-page="peta"] .mapgrid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body[data-page="peta"] .mapbox {
+    aspect-ratio: 100 / 95 !important;
+  }
+
+  body[data-page="peta"] .map-hero {
+    padding: 28px 0 !important;
+  }
+}
+
+@media (max-width: 500px) {
+  body[data-page="peta"] .mapbox {
+    aspect-ratio: 100 / 100 !important;
+  }
+
+  body[data-page="peta"] .pin span {
+    font-size: 9px !important;
+    max-width: 90px;
+  }
+}
+
 </style>
 </head>
 
@@ -582,4 +846,5 @@ body[data-page="peta"] .top nav a {
 
 </body>
 </html>
+
 
