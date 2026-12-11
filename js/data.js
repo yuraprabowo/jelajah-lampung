@@ -44,7 +44,7 @@ const KULINER = [
   kutip:'Sambalnya jangan pelit, ikannya jangan buru-buru dihabiskan.',
   fakta:{Asal:'Lampung',Rasa:'Pedas, asam, gurih','Dimakan dengan':'Nasi dan lalapan','Cari di':'Rumah makan khas Lampung'},
   tips:['Tanyakan apakah seruitnya memakai tempoyak jika kamu tidak suka rasa fermentasi.','Minta level pedas sebelum dicampur.']},
- {id:'gulai-taboh',foto:'https://jadesta.kemenparekraf.go.id/imgpost/33252.jpg',nama:'Gulai Taboh',daerah:'Lampung',kategori:'Masakan utama',scene:'kuliner',pal:['#F9E1A0','#E8B866','#FFF8DA','#C0721C','#8A4B12'],
+ {id:'gulai-taboh',foto:'images/gulai-taboh.png',nama:'Gulai Taboh',daerah:'Lampung',kategori:'Masakan utama',scene:'kuliner',pal:['#F9E1A0','#E8B866','#FFF8DA','#C0721C','#8A4B12'],
   ringkas:'Gulai bersantan yang sering muncul di meja acara keluarga.',
   isi:['Gulai taboh adalah masakan berkuah santan dengan bumbu rempah yang kuat. Hidangan ini sering dibuat untuk acara keluarga karena porsinya besar dan cocok dimakan beramai-ramai.','Resep dan isiannya berbeda antar daerah dan keluarga, jadi jangan heran kalau rasanya berbeda di tiap warung. Itu justru bagian serunya.'],
   kutip:'Kuahnya yang bikin nambah, bukan lauknya.',
@@ -75,5 +75,6 @@ const RUTE=[
  {id:'satwa',judul:'Sehari bersama gajah',durasi:'1 hari',ids:['way-kambas','seruit'],langkah:[['Pagi','Masuk Way Kambas dan lihat latihan gajah.'],['Siang','Makan siang dengan seruit atau gulai taboh.'],['Sore','Pulang dengan membawa keripik pisang.']]},
  {id:'barat',judul:'Dari danau ke ombak',durasi:'3 hari 2 malam',ids:['ranau','tanjung-setia','kopi-robusta'],langkah:[['Hari 1','Tiba di Danau Ranau, santai di tepi air sampai sore.'],['Hari 2','Turun ke pesisir dan menuju Tanjung Setia.'],['Hari 3','Belajar selancar atau menunggu matahari terbenam.']]}
 ];
+
 
 
