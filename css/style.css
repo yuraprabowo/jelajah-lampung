@@ -669,3 +669,176 @@ footer {
   }
 }
 
+
+/* ===== REDESAIN MINIMALIS HALAMAN PETA ===== */
+
+body[data-page="peta"] {
+  background: #F7F8F5;
+  color: #243B35;
+}
+
+body[data-page="peta"] .page-h {
+  max-width: 850px;
+  margin: 42px auto 28px;
+  text-align: left;
+}
+
+body[data-page="peta"] .page-h h1 {
+  color: #193D35;
+  font-family: var(--disp);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.12;
+  letter-spacing: -1.2px;
+  margin-bottom: 12px;
+}
+
+body[data-page="peta"] .page-h p {
+  max-width: 620px;
+  color: #64736D;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+body[data-page="peta"] .sec {
+  margin-top: 38px;
+  margin-bottom: 16px;
+}
+
+body[data-page="peta"] .sec h2 {
+  color: #193D35;
+  font-size: 1.45rem;
+  letter-spacing: -.4px;
+}
+
+body[data-page="peta"] .mapbox {
+  background: #E5EFE8;
+  border: 1px solid #D5E1D8;
+  border-radius: 18px;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+body[data-page="peta"] .mapbox::before,
+body[data-page="peta"] .mapbox::after {
+  display: none;
+}
+
+body[data-page="peta"] .pin {
+  background: #FFFFFF;
+  color: #28594A;
+  border: 1px solid #B9CFC1;
+  border-radius: 7px;
+  box-shadow: 0 2px 6px rgba(30, 60, 45, .10);
+  font-size: 11px;
+  font-weight: 700;
+  transition: background .18s ease, color .18s ease;
+}
+
+body[data-page="peta"] .pin:hover,
+body[data-page="peta"] .pin[aria-pressed="true"] {
+  background: #245C49;
+  color: #FFFFFF;
+  border-color: #245C49;
+  box-shadow: 0 3px 10px rgba(30, 60, 45, .16);
+  transform: none;
+}
+
+body[data-page="peta"] #info {
+  background: #FFFFFF;
+  border: 1px solid #E3E9E4;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(30, 60, 45, .05);
+}
+
+body[data-page="peta"] #info h2 {
+  color: #193D35;
+  font-size: 1.35rem;
+  margin: 12px 0 8px;
+}
+
+body[data-page="peta"] #info p {
+  color: #64736D;
+  line-height: 1.75;
+}
+
+body[data-page="peta"] #info .art {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+body[data-page="peta"] .rute {
+  background: #FFFFFF;
+  border: 1px solid #E3E9E4;
+  border-radius: 15px;
+  box-shadow: none;
+  padding: 22px;
+}
+
+body[data-page="peta"] .rute:hover {
+  transform: none;
+  box-shadow: 0 5px 16px rgba(30, 60, 45, .07);
+}
+
+body[data-page="peta"] .rute h3 {
+  color: #193D35;
+  font-size: 1.1rem;
+}
+
+body[data-page="peta"] .rute .kat {
+  color: #A66C32;
+  font-size: 12px;
+  letter-spacing: .3px;
+}
+
+body[data-page="peta"] .rute ol {
+  color: #64736D;
+  line-height: 1.8;
+}
+
+body[data-page="peta"] .rute li::marker {
+  color: #4F8068;
+}
+
+body[data-page="peta"] .rute .btn {
+  background: #245C49;
+  color: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+body[data-page="peta"] #plan {
+  background: #FFFFFF;
+  border: 1px solid #E3E9E4;
+  border-radius: 14px;
+  padding: 18px 18px 18px 38px;
+  color: #52645B;
+}
+
+body[data-page="peta"] #plan li {
+  padding: 10px 0;
+  border-bottom: 1px solid #EDF0ED;
+}
+
+body[data-page="peta"] #clear {
+  border-radius: 8px;
+}
+
+body[data-page="peta"] .tools {
+  gap: 12px;
+}
+
+@media (max-width: 700px) {
+  body[data-page="peta"] .page-h {
+    margin: 28px auto 20px;
+  }
+
+  body[data-page="peta"] #info {
+    padding: 17px;
+  }
+
+  body[data-page="peta"] .rute {
+    padding: 18px;
+  }
+}
+
