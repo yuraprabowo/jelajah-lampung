@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -193,6 +193,299 @@ body[data-page="peta"] .rutes > * {
         padding: 18px;
     }
 }
+
+/* ===== REVISI TAMPILAN PETA: ATLAS WISATA ===== */
+
+body[data-page="peta"] {
+  background: #f5f5ef;
+  color: #293d32;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Judul utama dibuat lebih ringkas */
+body[data-page="peta"] .map-hero {
+  background: linear-gradient(110deg, #e5eee5, #f1efe4) !important;
+  color: #293d32 !important;
+  padding: 38px 7% !important;
+  margin-bottom: 30px !important;
+}
+
+body[data-page="peta"] .map-hero-inner {
+  max-width: 720px;
+}
+
+body[data-page="peta"] .map-eyebrow {
+  color: #66816c !important;
+  font-size: 11px !important;
+  letter-spacing: 1.5px !important;
+  font-weight: 700;
+}
+
+body[data-page="peta"] .map-hero h1 {
+  color: #244936 !important;
+  font-size: clamp(27px, 3.5vw, 40px) !important;
+  line-height: 1.2 !important;
+  margin: 10px 0 !important;
+  letter-spacing: -0.7px;
+}
+
+body[data-page="peta"] .map-hero p {
+  color: #596b5e !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+  max-width: 560px;
+}
+
+body[data-page="peta"] .map-intro {
+  margin-bottom: 20px !important;
+}
+
+body[data-page="peta"] .map-intro h2,
+body[data-page="peta"] .sec h2 {
+  color: #294d38 !important;
+  font-size: clamp(21px, 2.4vw, 27px) !important;
+  line-height: 1.3;
+  margin-bottom: 7px !important;
+}
+
+body[data-page="peta"] .map-intro p {
+  color: #68766c;
+  font-size: 13.5px;
+  line-height: 1.7;
+  max-width: 680px;
+}
+
+/* Susunan peta dan informasi */
+body[data-page="peta"] .mapgrid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr) !important;
+  gap: 20px !important;
+  align-items: start;
+  padding: 0 0 25px !important;
+}
+
+body[data-page="peta"] .mapbox {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  min-height: 0 !important;
+  aspect-ratio: 100 / 95 !important;
+  padding: 15px !important;
+  background: #e9eee5 !important;
+  border: 1px solid #d5dfd3 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(37, 65, 45, .06) !important;
+}
+
+/* Bentuk peta dibuat lebih lembut */
+body[data-page="peta"] .mapbox > svg {
+  width: 100%;
+  height: 100%;
+}
+
+body[data-page="peta"] .mapbox > svg > path:first-child {
+  fill: #d5e4d6;
+  stroke: #55765d;
+  stroke-width: 1.1;
+}
+
+body[data-page="peta"] .mapbox > svg > path:nth-child(2) {
+  stroke: #a9c4ad;
+  stroke-width: 1.3;
+}
+
+body[data-page="peta"] .mapbox > svg text {
+  fill: #42634a;
+  font-size: 4.2px;
+}
+
+/* Memperbaiki titik lokasi yang sebelumnya berbentuk kotak */
+body[data-page="peta"] .pin {
+  width: 15px !important;
+  height: 15px !important;
+  min-width: 15px !important;
+  min-height: 15px !important;
+  padding: 0 !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 50% !important;
+  background: #c66e43 !important;
+  box-shadow: 0 1px 5px rgba(30, 55, 38, .25) !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 5;
+}
+
+body[data-page="peta"] .pin:hover {
+  background: #315d40 !important;
+  transform: translate(-50%, -50%) scale(1.18) !important;
+}
+
+body[data-page="peta"] .pin[aria-pressed="true"] {
+  background: #315d40 !important;
+  border-color: #f5d58a !important;
+  box-shadow: 0 0 0 3px rgba(49, 93, 64, .18) !important;
+  transform: translate(-50%, -50%) scale(1.2) !important;
+}
+
+/* Nama lokasi tetap terlihat di samping titik */
+body[data-page="peta"] .pin span {
+  position: absolute;
+  left: 145%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  width: max-content;
+  max-width: 125px;
+  padding: 3px 7px;
+  border: 1px solid #dce5d9;
+  border-radius: 5px;
+  background: #fffdf7;
+  color: #344e3a !important;
+  font-size: 10px !important;
+  font-weight: 600;
+  line-height: 1.4;
+  text-shadow: none !important;
+  white-space: nowrap;
+}
+
+body[data-page="peta"] .pin.l span {
+  left: auto;
+  right: 145%;
+}
+
+/* Kartu informasi dibuat lebih kecil dan rapi */
+body[data-page="peta"] .panel {
+  padding: 17px !important;
+  margin-bottom: 15px !important;
+  background: #fffefa !important;
+  border: 1px solid #e1e5da !important;
+  border-radius: 11px !important;
+  box-shadow: 0 3px 12px rgba(37, 65, 45, .05) !important;
+}
+
+body[data-page="peta"] .panel h2 {
+  color: #294d38 !important;
+  font-size: 18px !important;
+  line-height: 1.35;
+  margin: 0 0 9px !important;
+}
+
+body[data-page="peta"] .panel p,
+body[data-page="peta"] .panel li {
+  color: #657268;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+body[data-page="peta"] #info .art {
+  border-radius: 8px;
+  margin-bottom: 12px !important;
+}
+
+body[data-page="peta"] #info h2 {
+  font-size: 19px !important;
+}
+
+body[data-page="peta"] .save {
+  padding: 8px 12px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+body[data-page="peta"] #info a:not(.save) {
+  font-size: 12px;
+  color: #39718a;
+}
+
+/* Daftar perjalanan */
+body[data-page="peta"] .plan {
+  padding-left: 0 !important;
+  list-style: none;
+}
+
+body[data-page="peta"] .plan li {
+  gap: 10px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #e8ebe4;
+}
+
+/* Rekomendasi rute */
+body[data-page="peta"] .sec {
+  padding-top: 28px !important;
+  padding-bottom: 35px !important;
+}
+
+body[data-page="peta"] .sec h2 {
+  margin-bottom: 17px !important;
+}
+
+body[data-page="peta"] .rutes {
+  gap: 14px !important;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+}
+
+body[data-page="peta"] .rute {
+  padding: 17px !important;
+  background: #fffefa !important;
+  border: 1px solid #e1e5da !important;
+  border-radius: 10px !important;
+  box-shadow: 0 3px 12px rgba(37, 65, 45, .05) !important;
+}
+
+body[data-page="peta"] .rute h3 {
+  color: #294d38;
+  font-size: 17px;
+}
+
+body[data-page="peta"] .rute li {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+body[data-page="peta"] .rute .btn {
+  padding: 8px 12px;
+  font-size: 12px;
+  box-shadow: none;
+  border-radius: 6px;
+}
+
+/* Navigasi lebih proporsional */
+body[data-page="peta"] .top .brand {
+  font-size: 1.05rem;
+}
+
+body[data-page="peta"] .top nav a {
+  font-size: 13px;
+}
+
+/* Responsif */
+@media (max-width: 800px) {
+  body[data-page="peta"] .mapgrid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body[data-page="peta"] .mapbox {
+    aspect-ratio: 100 / 90 !important;
+  }
+
+  body[data-page="peta"] .map-hero {
+    padding: 30px 22px !important;
+  }
+}
+
+@media (max-width: 500px) {
+  body[data-page="peta"] .mapbox {
+    aspect-ratio: 100 / 100 !important;
+    padding: 9px !important;
+  }
+
+  body[data-page="peta"] .pin span {
+    font-size: 9px !important;
+    max-width: 95px;
+  }
+}
+
 </style>
 </head>
 
@@ -204,7 +497,7 @@ body[data-page="peta"] .rutes > * {
 
 <section class="map-hero">
     <div class="map-hero-inner">
-        <span class="map-eyebrow">Jelajah Lampung • Peta Perjalanan</span>
+        <span class="map-eyebrow">Jelajah Lampung â€¢ Peta Perjalanan</span>
         <h1>Temukan Tempat, Rencanakan Perjalanan</h1>
         <p>
             Kenali berbagai destinasi wisata dan kuliner Lampung.
@@ -289,3 +582,4 @@ body[data-page="peta"] .rutes > * {
 
 </body>
 </html>
+
