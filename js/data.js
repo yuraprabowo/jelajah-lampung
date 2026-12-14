@@ -1,6 +1,6 @@
 ﻿// Konten simulasi. Ganti/tambah isi sesuai riset kelompok. Isi "foto" dengan path gambar (mis. "img/pahawang.jpg") untuk memakai foto asli.
 const WISATA = [
- {id:'way-kambas',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/TN_Way_Kambas.jpg',nama:'Taman Nasional Way Kambas',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/TN_Way_Kambas.jpg',daerah:'Lampung Timur',kategori:'Alam & Satwa',scene:'hutan',pal:['#BFE3C2','#F6E7A8','#FFF6C9','#2F6B3F','#173F27'],x:82,y:44,
+ {id:'way-kambas',foto:'https://www.traveloka.com/id-id/explore/destination/mengenal-lebih-dekat-taman-nasional-way-kambas-acc/180590?utm_id=YAYGNHV0',nama:'Taman Nasional Way Kambas',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/TN_Way_Kambas.jpg',daerah:'Lampung Timur',kategori:'Alam & Satwa',scene:'hutan',pal:['#BFE3C2','#F6E7A8','#FFF6C9','#2F6B3F','#173F27'],x:82,y:44,
   ringkas:'Hutan dataran rendah tempat gajah sumatera masih berjalan bebas.',
   isi:['Way Kambas adalah kawasan konservasi di Lampung Timur yang terkenal dengan gajah sumatera. Di dalamnya ada Pusat Latihan Gajah, tempat gajah-gajah dirawat dan dilatih bersama para pawang.','Kawasan ini juga punya Suaka Rhino Sumatera, tempat badak sumatera dilindungi dan dikembangbiakkan. Pengunjung tidak bisa masuk sembarangan ke area badak, jadi tanyakan dulu aturannya ke petugas.'],
   kutip:'Datang pagi, bicara pelan, dan biarkan gajahnya yang jadi bintang.',
