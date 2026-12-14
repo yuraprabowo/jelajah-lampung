@@ -1,18 +1,18 @@
 ﻿// Konten simulasi. Ganti/tambah isi sesuai riset kelompok. Isi "foto" dengan path gambar (mis. "img/pahawang.jpg") untuk memakai foto asli.
 const WISATA = [
- {id:'way-kambas',foto:'https://www.traveloka.com/id-id/explore/destination/mengenal-lebih-dekat-taman-nasional-way-kambas-acc/180590?utm_id=YAYGNHV0',nama:'Taman Nasional Way Kambas',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/TN_Way_Kambas.jpg',daerah:'Lampung Timur',kategori:'Alam & Satwa',scene:'hutan',pal:['#BFE3C2','#F6E7A8','#FFF6C9','#2F6B3F','#173F27'],x:82,y:44,
+ {id:'way-kambas',foto:'images/waykambas.webp',nama:'Taman Nasional Way Kambas',foto:'images/waykambas.webp',daerah:'Lampung Timur',kategori:'Alam & Satwa',scene:'hutan',pal:['#BFE3C2','#F6E7A8','#FFF6C9','#2F6B3F','#173F27'],x:82,y:44,
   ringkas:'Hutan dataran rendah tempat gajah sumatera masih berjalan bebas.',
   isi:['Way Kambas adalah kawasan konservasi di Lampung Timur yang terkenal dengan gajah sumatera. Di dalamnya ada Pusat Latihan Gajah, tempat gajah-gajah dirawat dan dilatih bersama para pawang.','Kawasan ini juga punya Suaka Rhino Sumatera, tempat badak sumatera dilindungi dan dikembangbiakkan. Pengunjung tidak bisa masuk sembarangan ke area badak, jadi tanyakan dulu aturannya ke petugas.'],
   kutip:'Datang pagi, bicara pelan, dan biarkan gajahnya yang jadi bintang.',
   fakta:{Daerah:'Lampung Timur','Cocok untuk':'Keluarga, pengamat satwa','Waktu terbaik':'Pagi hari, musim kemarau','Perlu dibawa':'Topi, obat nyamuk, air minum'},
   tips:['Ikuti arahan petugas dan jangan memberi makan satwa sembarangan.','Pakai pakaian berwarna netral, bukan merah menyala.','Cek jam kunjungan sebelum berangkat karena bisa berubah.']},
- {id:'pahawang',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Pulau_pahawang.jpg',nama:'Pulau Pahawang',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Pulau_pahawang.jpg',daerah:'Pesawaran',kategori:'Pulau & Laut',scene:'pulau',pal:['#9ED8E0','#E8F6F2','#FFF3B0','#1B8AA0','#2F7D5B'],x:56,y:78,
+ {id:'pahawang',foto:'images/pahawang.jpg',nama:'Pulau Pahawang',foto:'	images/pahawang.jpg',daerah:'Pesawaran',kategori:'Pulau & Laut',scene:'pulau',pal:['#9ED8E0','#E8F6F2','#FFF3B0','#1B8AA0','#2F7D5B'],x:56,y:78,
   ringkas:'Snorkeling santai di perairan tenang, cukup dekat dari Bandar Lampung.',
   isi:['Pahawang terletak di Teluk Lampung dan paling nyaman dikunjungi lewat penyeberangan perahu dari dermaga di Pesawaran. Perairannya relatif tenang, cocok untuk snorkeling pemula.','Banyak warga yang membuka homestay dan menyewakan alat snorkeling. Menginap satu malam jauh lebih enak daripada pulang-pergi hari itu juga, karena pagi di pulau ini sepi sekali.'],
   kutip:'Airnya jernih sampai kita lupa mau foto dulu atau langsung nyebur.',
   fakta:{Daerah:'Pesawaran','Cocok untuk':'Snorkeling, menginap santai','Waktu terbaik':'Musim kemarau, laut tenang','Perlu dibawa':'Tabir surya, baju ganti, uang tunai'},
   tips:['Gunakan tabir surya yang ramah terumbu karang.','Jangan menginjak atau mengambil karang.','Pesan perahu dan homestay lewat warga setempat.']},
- {id:'kiluan',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Teluk_kiluan_lampung.jpg',nama:'Teluk Kiluan',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/Teluk_kiluan_lampung.jpg',daerah:'Tanggamus',kategori:'Pulau & Laut',scene:'pantai',pal:['#FFD9A8','#FF9E7A','#FFF1C2','#1F7A8C','#E7C48B'],x:36,y:80,
+ {id:'kiluan',foto:'images/kiluan.jpg',nama:'Teluk Kiluan',foto:'images/kiluan.jpg',daerah:'Tanggamus',kategori:'Pulau & Laut',scene:'pantai',pal:['#FFD9A8','#FF9E7A','#FFF1C2','#1F7A8C','#E7C48B'],x:36,y:80,
   ringkas:'Berlayar subuh dengan perahu kecil untuk bertemu lumba-lumba di laut lepas.',
   isi:['Kiluan dikenal sebagai tempat melihat lumba-lumba liar. Perahu jukung berangkat pagi sekali karena lumba-lumba paling mudah ditemui saat laut masih tenang.','Tidak ada jaminan lumba-lumba muncul, dan justru itu yang membuatnya menyenangkan. Kalau sedang tidak beruntung, pemandangan teluknya sudah cukup untuk dibawa pulang.'],
   kutip:'Kalau lumba-lumba tidak muncul, ya sudah, sarapan di pantai pun tidak buruk.',
@@ -38,7 +38,7 @@ const WISATA = [
   tips:['Udara dingin di malam hari, bawa jaket.','Coba ikan danau di warung tepi air.','Jalan menuju lokasi berkelok, atur waktu istirahat.']}
 ];
 const KULINER = [
- {id:'seruit',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/SERUIT_Lampung.jpg',nama:'Seruit',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/SERUIT_Lampung.jpg',daerah:'Seluruh Lampung',kategori:'Masakan utama',scene:'kuliner',pal:['#FFD28A','#F7A55B','#FFF1C9','#B7471F','#E9852F'],
+ {id:'seruit',foto:'images/seruit.jpg',nama:'Seruit',foto:'https://commons.wikimedia.org/wiki/Special:FilePath/SERUIT_Lampung.jpg',daerah:'Seluruh Lampung',kategori:'Masakan utama',scene:'kuliner',pal:['#FFD28A','#F7A55B','#FFF1C9','#B7471F','#E9852F'],
   ringkas:'Ikan yang disuwir lalu diuleni dengan sambal terasi, makan bareng-bareng.',
   isi:['Seruit adalah hidangan khas Lampung berupa ikan goreng atau bakar yang disuwir, lalu dicampur sambal terasi. Sebagian orang menambahkan tempoyak atau mangga muda untuk rasa asam yang segar.','Biasanya seruit disantap bersama nasi hangat dan lalapan, dan paling enak dimakan ramai-ramai. Tidak ada aturan ketat soal resepnya, setiap keluarga punya takarannya sendiri.'],
   kutip:'Sambalnya jangan pelit, ikannya jangan buru-buru dihabiskan.',
